@@ -16,6 +16,11 @@ a{color:var(--link)}
 /* Header: scene + title band */
 .hero{display:block}
 .scene{display:block;width:100%;height:clamp(140px,26vw,260px)}
+.scene[hidden],.photo[hidden]{display:none}
+.photo{position:relative;margin:0;background:#dfe7ea}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover}
+.photo figcaption{position:absolute;right:8px;bottom:6px;font-size:.7rem}
+.photo figcaption a{color:#fff;text-decoration:none;background:rgba(0,0,0,.35);padding:1px 6px;border-radius:2px}
 .title-band{background:var(--band);color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px;padding:16px}
 .place{margin:0;font-size:1.1rem;font-weight:700;line-height:1.2}
 h1{margin:0;font-size:1.75rem;font-weight:300;line-height:1.2}
