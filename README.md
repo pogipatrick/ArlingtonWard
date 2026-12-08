@@ -13,3 +13,7 @@ One page with the ward calendar, the stake calendar, upcoming Sundays, and flyer
 ## Legend
 
 The colored buttons above the calendar show or hide each kind of event. Leadership-only stake meetings (high council, stake council, committees, other wards' conferences) are left out on purpose, since this is a public site. Each person's choice is remembered on their device.
+
+## QR code
+
+`qr/` has a QR code that opens the site: `arlington-ward-calendar-qr-labeled.png` (with title, for posters and the bulletin), `arlington-ward-calendar-qr.png` (code only, 1640 px), and `arlington-ward-calendar-qr.svg` (scales to any size for print).
