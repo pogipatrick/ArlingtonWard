@@ -6,12 +6,6 @@
   "allDay": true
  },
  {
-  "date": "2026-12-13",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
   "date": "2026-12-20",
   "title": "Christmas sacrament meeting",
   "type": "sunday",
@@ -30,19 +24,6 @@
   "title": "Christmas",
   "type": "holiday",
   "allDay": true
- },
- {
-  "date": "2026-12-27",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2026-12-27",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
  },
  {
   "date": "2027-01-01",
@@ -79,27 +60,6 @@
   "details": "Meet at the temple at 8 PM."
  },
  {
-  "date": "2027-01-10",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-01-14",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-01-16",
-  "title": "2027 Youth Theme Activity",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Youth Theme"
- },
- {
   "date": "2027-01-17",
   "title": "Linger Longer",
   "type": "ward",
@@ -131,27 +91,6 @@
   "type": "sunday",
   "allDay": true,
   "alsoStake": "Arlington Ward Conference"
- },
- {
-  "date": "2027-01-24",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-01-24",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
- },
- {
-  "date": "2027-01-28",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
  },
  {
   "date": "2027-01-31",
@@ -188,23 +127,9 @@
   "alsoStake": "Fast Sunday"
  },
  {
-  "date": "2027-02-11",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
   "date": "2027-02-14",
   "title": "Valentine's Day",
   "type": "holiday",
-  "allDay": true
- },
- {
-  "date": "2027-02-14",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
   "allDay": true
  },
  {
@@ -220,39 +145,11 @@
   "allDay": true
  },
  {
-  "date": "2027-02-20",
-  "title": "Youth Conference",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Youth Conference"
- },
- {
   "date": "2027-02-21",
   "title": "Firm in the Faith Fireside",
   "type": "stake",
   "start": "19:00",
   "alsoStake": "Firm in the Faith"
- },
- {
-  "date": "2027-02-25",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-02-28",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-02-28",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
  },
  {
   "date": "2027-03-04",
@@ -267,20 +164,6 @@
   "type": "sunday",
   "allDay": true,
   "alsoStake": "Fast Sunday"
- },
- {
-  "date": "2027-03-11",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-03-14",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
  },
  {
   "date": "2027-03-14",
@@ -304,14 +187,6 @@
   "alsoStake": "Stake Conference"
  },
  {
-  "date": "2027-03-25",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
   "date": "2027-03-26",
   "title": "Good Friday",
   "type": "holiday",
@@ -321,18 +196,6 @@
   "date": "2027-03-28",
   "title": "Easter Sunday",
   "type": "holiday",
-  "allDay": true
- },
- {
-  "date": "2027-03-28",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-04-01",
-  "title": "April Fools activity",
-  "type": "youth",
   "allDay": true
  },
  {
@@ -350,25 +213,11 @@
   "endDate": "2027-04-04"
  },
  {
-  "date": "2027-04-08",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
   "date": "2027-04-11",
   "title": "Fast Sunday",
   "type": "sunday",
   "allDay": true,
   "alsoStake": "Fast Sunday"
- },
- {
-  "date": "2027-04-11",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
  },
  {
   "date": "2027-04-15",
@@ -381,34 +230,6 @@
   "title": "Family History Fair",
   "type": "temple",
   "allDay": true
- },
- {
-  "date": "2027-04-17",
-  "title": "Juniors / seniors temple trip",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Temple Trip"
- },
- {
-  "date": "2027-04-22",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-04-25",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-04-25",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
  },
  {
   "date": "2027-05-01",
@@ -445,34 +266,6 @@
   "allDay": true
  },
  {
-  "date": "2027-05-09",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-05-13",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-05-14",
-  "title": "Priesthood campout, Cascade Park",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Campout"
- },
- {
-  "date": "2027-05-15",
-  "title": "Stake youth activity",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Youth Activity"
- },
- {
   "date": "2027-05-20",
   "title": "Relief Society activity",
   "type": "ward",
@@ -490,27 +283,6 @@
   "title": "General Primary broadcast",
   "type": "ward",
   "allDay": true
- },
- {
-  "date": "2027-05-23",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-05-23",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
- },
- {
-  "date": "2027-05-27",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
  },
  {
   "date": "2027-05-30",
@@ -539,27 +311,6 @@
   "alsoStake": "Fast Sunday"
  },
  {
-  "date": "2027-06-06",
-  "title": "Seminary graduation",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Seminary Graduation"
- },
- {
-  "date": "2027-06-10",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-06-13",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
   "date": "2027-06-17",
   "title": "Relief Society activity",
   "type": "ward",
@@ -585,37 +336,10 @@
   "alsoStake": "Firm in the Faith"
  },
  {
-  "date": "2027-06-24",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-06-26",
-  "title": "Lake Day / Evening",
-  "type": "ward",
-  "allDay": true
- },
- {
   "date": "2027-06-26",
   "title": "Father & Daughter Dance",
   "type": "ward",
   "allDay": true
- },
- {
-  "date": "2027-06-27",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-06-27",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
  },
  {
   "date": "2027-07-01",
@@ -638,38 +362,9 @@
   "allDay": true
  },
  {
-  "date": "2027-07-08",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
   "date": "2027-07-15",
   "title": "Relief Society activity",
   "type": "ward",
-  "allDay": true
- },
- {
-  "date": "2027-07-22",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-07-25",
-  "title": "SLC temple trip kickoff / parent meeting",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Kickoff"
- },
- {
-  "date": "2027-07-25",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
   "allDay": true
  },
  {
@@ -678,28 +373,6 @@
   "type": "sunday",
   "allDay": true,
   "alsoStake": "Fast Sunday"
- },
- {
-  "date": "2027-08-02",
-  "title": "Salt Lake City youth temple trip",
-  "type": "youth",
-  "allDay": true,
-  "endDate": "2027-08-06",
-  "alsoStake": "SLC Temple Trip"
- },
- {
-  "date": "2027-08-08",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-08-12",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
  },
  {
   "date": "2027-08-14",
@@ -713,27 +386,6 @@
   "title": "Relief Society activity",
   "type": "ward",
   "allDay": true
- },
- {
-  "date": "2027-08-22",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-08-22",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
- },
- {
-  "date": "2027-08-26",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
  },
  {
   "date": "2027-08-29",
@@ -762,37 +414,9 @@
   "alsoStake": "Fast Sunday"
  },
  {
-  "date": "2027-09-05",
-  "title": "Seminary kickoff",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Seminary Kickoff"
- },
- {
   "date": "2027-09-06",
   "title": "Labor Day",
   "type": "holiday",
-  "allDay": true
- },
- {
-  "date": "2027-09-09",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-09-11",
-  "title": "Hiking activity",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Hike"
- },
- {
-  "date": "2027-09-12",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
   "allDay": true
  },
  {
@@ -809,32 +433,11 @@
   "alsoStake": "Firm in the Faith"
  },
  {
-  "date": "2027-09-23",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
   "date": "2027-09-26",
   "title": "Fast Sunday",
   "type": "sunday",
   "allDay": true,
   "alsoStake": "Fast Sunday"
- },
- {
-  "date": "2027-09-26",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-09-26",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
  },
  {
   "date": "2027-10-02",
@@ -851,31 +454,10 @@
   "details": "6:30 PM for ward, 7 PM for stake."
  },
  {
-  "date": "2027-10-09",
-  "title": "Stake youth activity",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Youth Activity"
- },
- {
-  "date": "2027-10-10",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
   "date": "2027-10-11",
   "title": "Columbus Day",
   "type": "holiday",
   "allDay": true
- },
- {
-  "date": "2027-10-14",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
  },
  {
   "date": "2027-10-21",
@@ -889,27 +471,6 @@
   "type": "ward",
   "allDay": true,
   "alsoStake": "Super Saturday"
- },
- {
-  "date": "2027-10-24",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-10-24",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
- },
- {
-  "date": "2027-10-28",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
  },
  {
   "date": "2027-10-31",
@@ -951,25 +512,10 @@
   "allDay": true
  },
  {
-  "date": "2027-11-11",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
   "date": "2027-11-13",
   "title": "New member dinner",
   "type": "ward",
   "allDay": true
- },
- {
-  "date": "2027-11-13",
-  "title": "Multi-stake youth activity",
-  "type": "youth",
-  "allDay": true,
-  "alsoStake": "Multi-Stake"
  },
  {
   "date": "2027-11-14",
@@ -977,12 +523,6 @@
   "type": "sunday",
   "allDay": true,
   "alsoStake": "Fast Sunday"
- },
- {
-  "date": "2027-11-14",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
  },
  {
   "date": "2027-11-18",
@@ -995,19 +535,6 @@
   "title": "Thanksgiving",
   "type": "holiday",
   "allDay": true
- },
- {
-  "date": "2027-11-28",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-11-28",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
  },
  {
   "date": "2027-12-02",
@@ -1038,20 +565,6 @@
   "alsoStake": "Nativity"
  },
  {
-  "date": "2027-12-09",
-  "title": "Anchor class",
-  "type": "youth",
-  "start": "19:00",
-  "details": "For high school juniors, seniors and recent graduates.",
-  "alsoStake": "Anchor"
- },
- {
-  "date": "2027-12-12",
-  "title": "Young Men take the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
   "date": "2027-12-16",
   "title": "Relief Society activity",
   "type": "ward",
@@ -1062,18 +575,5 @@
   "title": "Christmas",
   "type": "holiday",
   "allDay": true
- },
- {
-  "date": "2027-12-26",
-  "title": "Elders Quorum takes the sacrament to members who can't attend",
-  "type": "sunday",
-  "allDay": true
- },
- {
-  "date": "2027-12-26",
-  "title": "Bishop's Youth Discussion",
-  "type": "youth",
-  "start": "19:00",
-  "end": "20:00"
  }
 ]

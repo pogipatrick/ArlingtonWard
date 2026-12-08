@@ -26,6 +26,8 @@ LEADER_ONLY = re.compile(
     r"High Council|Stake Council|Committee|Leadership|Missionary Meeting|"
     r"Family History Meeting|Planning|zone conference|Organization Training|"
     r"Parent'?s meeting", re.I)
+# Youth events are left out too; this calendar is for the ward as a whole.
+YOUTH = re.compile(r"\bYouth\b|Anchor|Seminary|Jr\./Sr\.|Priesthood Commemoration Campout|Temple Trip Kickoff", re.I)
 STAKE_CENTER = re.compile(r"17222 43rd Ave", re.I)
 
 
@@ -45,6 +47,8 @@ def tidy_location(loc):
 
 
 def kind(title):
+    if YOUTH.search(title):
+        return "youth"
     if LEADER_ONLY.search(title):
         return "stakelead"
     if re.search(r"Ward Conference", title) and not title.startswith("Arlington Ward"):
@@ -128,7 +132,7 @@ def main():
         req = urllib.request.Request(FEED, headers={"User-Agent": "Mozilla/5.0 (ward-calendar)"})
         with urllib.request.urlopen(req, timeout=60) as r:
             raw = r.read()
-    events = [e for e in from_ics(raw) if e["type"] != "stakelead"]
+    events = [e for e in from_ics(raw) if e["type"] not in ("stakelead", "youth")]
     if not events:
         sys.exit("feed returned no events; keeping the old data/stake.json")
     write(events)

@@ -30,31 +30,12 @@
    "location": "Arlington Stake Center"
   },
   {
-   "date": "2026-11-12",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
    "date": "2026-11-14",
    "title": "New Member Dinner",
    "type": "stake",
    "source": "stake",
    "allDay": true,
    "details": "A social gathering for all individuals who have recently joined the church. More details to come."
-  },
-  {
-   "date": "2026-11-14",
-   "title": "Stake Youth Temple Trip",
-   "type": "stake",
-   "source": "stake",
-   "start": "07:00",
-   "end": "23:59",
-   "details": "Baptisms at the Seattle temple\n\nMeet at the Arlington Stake Center for 5:30 a.m. \n\n(7:00 a.m. session time)"
   },
   {
    "date": "2026-11-15",
@@ -146,13 +127,6 @@
    "location": "Arlington Stake Center"
   },
   {
-   "date": "2026-12-10",
-   "title": "Stake Youth Activity",
-   "type": "stake",
-   "source": "stake",
-   "allDay": true
-  },
-  {
    "date": "2026-12-18",
    "title": "Christmas piano and vocal recital",
    "type": "stake",
@@ -169,24 +143,6 @@
    "allDay": true
   },
   {
-   "date": "2027-01-14",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
-   "date": "2027-01-23",
-   "title": "2027 Youth Theme Activity",
-   "type": "stake",
-   "source": "stake",
-   "start": "12:00",
-   "end": "21:00",
-   "location": "Arlington Stake Center"
-  },
-  {
    "date": "2027-01-23",
    "title": "January Ministering Blitz Cookie Assembly",
    "type": "stake",
@@ -201,15 +157,6 @@
    "type": "stake",
    "source": "stake",
    "allDay": true
-  },
-  {
-   "date": "2027-01-28",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
   },
   {
    "date": "2027-01-31",
@@ -237,24 +184,6 @@
    "allDay": true
   },
   {
-   "date": "2027-02-11",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
-   "date": "2027-02-20",
-   "title": "Youth Conference and Multi-Stake Dance",
-   "type": "stake",
-   "source": "stake",
-   "allDay": true,
-   "details": "Youth Conference and Dance for youth turning 14 or older in 2027.",
-   "location": "Arlington Stake Center"
-  },
-  {
    "date": "2027-02-21",
    "title": "Firm in the Faith Fireside",
    "type": "stake",
@@ -264,29 +193,11 @@
    "location": "Arlington Stake Center"
   },
   {
-   "date": "2027-02-25",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
    "date": "2027-03-07",
    "title": "Fast Sunday",
    "type": "stake",
    "source": "stake",
    "allDay": true
-  },
-  {
-   "date": "2027-03-11",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
   },
   {
    "date": "2027-03-14",
@@ -311,55 +222,11 @@
    "allDay": true
   },
   {
-   "date": "2027-03-25",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
-   "date": "2027-04-01",
-   "title": "Arlington Stake Youth Activity",
-   "type": "stake",
-   "source": "stake",
-   "start": "16:00",
-   "end": "21:00",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2027-04-08",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
    "date": "2027-04-11",
    "title": "Fast Sunday",
    "type": "stake",
    "source": "stake",
    "allDay": true
-  },
-  {
-   "date": "2027-04-17",
-   "title": "Arlington Stake Jr./Sr. Temple Trip",
-   "type": "stake",
-   "source": "stake",
-   "start": "16:00",
-   "end": "21:00"
-  },
-  {
-   "date": "2027-04-22",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
   },
   {
    "date": "2027-05-02",
@@ -377,40 +244,12 @@
    "location": "Arlington Stake Center"
   },
   {
-   "date": "2027-05-13",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
-   "date": "2027-05-14",
-   "title": "Priesthood Commemoration Campout",
-   "type": "stake",
-   "source": "stake",
-   "start": "17:00",
-   "end": "10:00",
-   "endDate": "2027-05-15",
-   "details": "Annual commoration of the restorion of the Aaronic Priesthood with a campout at Cascade Park."
-  },
-  {
    "date": "2027-05-15",
    "title": "Blood Drive",
    "type": "stake",
    "source": "stake",
    "start": "07:00",
    "end": "17:00",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2027-05-15",
-   "title": "Arlington Stake Youth Activity",
-   "type": "stake",
-   "source": "stake",
-   "start": "18:00",
-   "end": "21:00",
    "location": "Arlington Stake Center"
   },
   {
@@ -432,38 +271,11 @@
    "location": "Arlington Stake Center"
   },
   {
-   "date": "2027-05-27",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
    "date": "2027-06-06",
    "title": "Fast Sunday",
    "type": "stake",
    "source": "stake",
    "allDay": true
-  },
-  {
-   "date": "2027-06-06",
-   "title": "Seminary Graduation",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "20:30",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2027-06-10",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
   },
   {
    "date": "2027-06-20",
@@ -475,15 +287,6 @@
    "location": "Arlington Stake Center"
   },
   {
-   "date": "2027-06-24",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
    "date": "2027-06-26",
    "title": "Arlington Stake Father/Daughter Dance",
    "type": "stake",
@@ -493,46 +296,11 @@
    "location": "Arlington Stake Center"
   },
   {
-   "date": "2027-06-29",
-   "title": "Arlington Stake Youth Lake Day/Evening",
-   "type": "stake",
-   "source": "stake",
-   "start": "16:00",
-   "end": "21:00"
-  },
-  {
    "date": "2027-07-04",
    "title": "Fast Sunday",
    "type": "stake",
    "source": "stake",
    "allDay": true
-  },
-  {
-   "date": "2027-07-08",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
-   "date": "2027-07-22",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
-   "date": "2027-07-25",
-   "title": "Salt Lake Temple Trip Kickoff / Parent Meeting",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "20:30",
-   "location": "Arlington Stake Center"
   },
   {
    "date": "2027-08-01",
@@ -542,23 +310,6 @@
    "allDay": true
   },
   {
-   "date": "2027-08-02",
-   "title": "Arlington Stake Youth SLC Temple Trip",
-   "type": "stake",
-   "source": "stake",
-   "allDay": true,
-   "endDate": "2027-08-06"
-  },
-  {
-   "date": "2027-08-12",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
    "date": "2027-08-14",
    "title": "Arlington Stake Primary Temple Trip",
    "type": "stake",
@@ -566,46 +317,11 @@
    "allDay": true
   },
   {
-   "date": "2027-08-26",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
    "date": "2027-09-05",
    "title": "Fast Sunday",
    "type": "stake",
    "source": "stake",
    "allDay": true
-  },
-  {
-   "date": "2027-09-05",
-   "title": "Seminary Kickoff",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "20:30",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2027-09-09",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
-   "date": "2027-09-11",
-   "title": "Arlington Stake Youth Hike",
-   "type": "stake",
-   "source": "stake",
-   "start": "10:00",
-   "end": "19:00"
   },
   {
    "date": "2027-09-19",
@@ -617,15 +333,6 @@
    "location": "Arlington Stake Center"
   },
   {
-   "date": "2027-09-23",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty at his home.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ."
-  },
-  {
    "date": "2027-09-26",
    "title": "Fast Sunday",
    "type": "stake",
@@ -633,40 +340,11 @@
    "allDay": true
   },
   {
-   "date": "2027-10-09",
-   "title": "Arlington Stake Youth Activity",
-   "type": "stake",
-   "source": "stake",
-   "start": "18:00",
-   "end": "21:00",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2027-10-14",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
    "date": "2027-10-23",
    "title": "Relief Society Super Saturday",
    "type": "stake",
    "source": "stake",
    "allDay": true,
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2027-10-28",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
    "location": "Arlington Stake Center"
   },
   {
@@ -691,24 +369,6 @@
    "allDay": true
   },
   {
-   "date": "2027-11-11",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2027-11-13",
-   "title": "Multi-Stake Youth Activity",
-   "type": "stake",
-   "source": "stake",
-   "start": "18:00",
-   "end": "21:00"
-  },
-  {
    "date": "2027-11-14",
    "title": "Relief Society Devotional",
    "type": "stake",
@@ -718,140 +378,11 @@
    "location": "Arlington Stake Center"
   },
   {
-   "date": "2027-11-25",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
    "date": "2027-12-05",
    "title": "Fast Sunday",
    "type": "stake",
    "source": "stake",
    "allDay": true
-  },
-  {
-   "date": "2027-12-09",
-   "title": "Arlington Stake Youth Nativity Night",
-   "type": "stake",
-   "source": "stake",
-   "start": "18:00",
-   "end": "21:00",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2027-12-23",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-01-13",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-01-27",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-02-10",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-02-24",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-03-09",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-03-23",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-04-13",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-04-27",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-05-11",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
-  },
-  {
-   "date": "2028-05-25",
-   "title": "Anchor",
-   "type": "stake",
-   "source": "stake",
-   "start": "19:00",
-   "end": "21:00",
-   "details": "Anchor - A deep dive with President Schilaty.\n(For all High School Juniors, Seniors and recent graduates.)\n\nExplore the most controversial themes in the Gospel Topics Essays. Learn what it means to be Anchored in the Gospel of Jesus Christ.",
-   "location": "Arlington Stake Center"
   }
  ]
 }

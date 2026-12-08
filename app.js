@@ -6,7 +6,6 @@
   var TYPES = [
     { id: "sunday", label: "Sundays", on: true },
     { id: "ward", label: "Ward", on: true },
-    { id: "youth", label: "Youth", on: true },
     { id: "temple", label: "Temple", on: true },
     { id: "stake", label: "Stake", on: true },
     { id: "holiday", label: "Holidays", on: true }
