@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arlington Ward Calendar</title>
+<meta name="claude:search" content="A ward calendar page combining ward events with stake events. Shows the next Sunday service, this week, upcoming Sundays, a month grid with color-coded event types that can be toggled, and activity flyers.">
+<meta name="description" content="Arlington Ward and Arlington Stake calendar, this week's events, upcoming Sundays and flyers, in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <svg class="scene" viewBox="0 0 920 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Evergreen trees in front of mountains">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3ea"/><stop offset="1" stop-color="#eef5f4"/></linearGradient>
+        <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9cfd6"/></linearGradient>
+        <g id="tree"><path d="M0-62 L14-30 H7 L19-6 H-19 L-7-30 H-14 Z" /><rect x="-2.5" y="-6" width="5" height="8"/></g>
+      </defs>
+      <rect width="920" height="260" fill="url(#sky)"/>
+      <circle cx="770" cy="70" r="34" fill="#fff6df" opacity=".9"/>
+      <path d="M0 190 L140 120 L230 160 L380 60 L470 120 L560 90 L700 150 L800 110 L920 160 V260 H0 Z" fill="#9db9c3"/>
+      <path d="M380 60 L412 82 L398 84 L384 98 L366 82 L352 80 Z" fill="url(#snow)"/>
+      <path d="M0 215 L120 170 L260 200 L420 150 L600 195 L760 160 L920 200 V260 H0 Z" fill="#6f98a6"/>
+      <g fill="#2f6b7c">
+        <use href="#tree" transform="translate(40 236) scale(1.1)"/><use href="#tree" transform="translate(78 240) scale(.8)"/>
+        <use href="#tree" transform="translate(190 238) scale(.9)"/><use href="#tree" transform="translate(640 240) scale(.85)"/>
+        <use href="#tree" transform="translate(860 236) scale(1.2)"/><use href="#tree" transform="translate(824 242) scale(.75)"/>
+      </g>
+      <path d="M0 238 Q230 222 460 236 T920 232 V260 H0 Z" fill="#1d5468"/>
+      <g fill="#123f50">
+        <use href="#tree" transform="translate(12 262) scale(1.5)"/><use href="#tree" transform="translate(120 262) scale(1.15)"/>
+        <use href="#tree" transform="translate(730 262) scale(1.3)"/><use href="#tree" transform="translate(900 262) scale(1.6)"/>
+      </g>
+    </svg>
+    <div class="title-band">
+      <div>
+        <p class="place">Arlington, WA</p>
+        <h1>Arlington Ward Calendar</h1>
+      </div>
+      <nav>
+        <a href="#week">This week</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#supplements">Flyers</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="panel">
+    <h2>Welcome</h2>
+    <p class="intro">Everything happening in the Arlington Ward and the Arlington Stake, in one place: Sunday meetings, activities, youth events and temple trips. Stake events update automatically.</p>
+
+    <article class="service" id="service">
+      <div class="service-art" aria-hidden="true">
+        <svg viewBox="0 0 120 90"><rect width="120" height="90" fill="#e6eff1"/><path d="M60 14 L66 30 V40 H54 V30 Z" fill="#9db9c3"/><rect x="30" y="40" width="60" height="38" fill="#ffffff" stroke="#9db9c3"/><rect x="54" y="56" width="12" height="22" fill="#6f98a6"/><rect x="38" y="48" width="8" height="10" fill="#cfe3ea"/><rect x="74" y="48" width="8" height="10" fill="#cfe3ea"/><path d="M0 78 H120 V90 H0 Z" fill="#c8d9cf"/></svg>
+      </div>
+      <div class="service-body">
+        <p class="eyebrow">Upcoming Sunday service</p>
+        <h3>Sacrament meeting</h3>
+        <p class="service-when" id="service-when"></p>
+        <p class="service-where"><a href="https://www.google.com/maps/search/?api=1&amp;query=17222+43rd+Ave+NE+Arlington+WA+98223" target="_blank" rel="noopener">17222 43rd Avenue Northeast, Arlington, WA</a></p>
+        <ul class="service-notes" id="service-notes"></ul>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=17222+43rd+Ave+NE+Arlington+WA+98223" target="_blank" rel="noopener">Directions</a>
+      </div>
+    </article>
+  </section>
+
+  <main>
+    <div class="top-row">
+      <section id="week" class="card">
+        <h2>This week</h2>
+        <p class="muted" id="week-range"></p>
+        <ul id="week-events" class="events"></ul>
+      </section>
+
+      <aside id="sundays" class="card">
+        <h2>Upcoming Sundays</h2>
+        <ul id="sunday-list" class="sundays"></ul>
+      </aside>
+    </div>
+
+    <section id="calendar" class="card">
+      <div class="cal-head">
+        <button id="prev" class="nav-btn" aria-label="Previous month">‹</button>
+        <h2 id="month-title"></h2>
+        <button id="next" class="nav-btn" aria-label="Next month">›</button>
+      </div>
+      <div class="legend" id="legend" aria-label="Show or hide event types"></div>
+      <div id="grid" class="grid" aria-hidden="true"></div>
+      <ul id="month-list" class="events month-list"></ul>
+      <p class="muted small" id="stake-updated"></p>
+    </section>
+
+    <section id="supplements" class="card">
+      <h2>Flyers</h2>
+      <p class="muted">Tap a flyer to see it full size.</p>
+      <div id="flyers" class="flyers"></div>
+    </section>
+  </main>
+</div>
+
+<footer>Unofficial Arlington Ward calendar kept by ward members · Times are Pacific.</footer>
+
+<script src="app.js?v=5"></script>
+</body>
+</html>
