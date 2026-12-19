@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:51-08:00",
+ "updated": "2026-12-18T17:03-08:00",
  "events": [
   {
    "date": "2026-11-22",
@@ -105,6 +105,24 @@
    "start": "19:00",
    "end": "21:00",
    "location": "Arlington Stake Center"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Painting classrooms and door jams",
+   "type": "stake",
+   "source": "stake",
+   "allDay": true,
+   "details": "Contractors will need access to the building all day, Friday and Saturday.",
+   "location": "Stakecenter"
+  },
+  {
+   "date": "2027-01-16",
+   "title": "Painting Classrooms and door jams",
+   "type": "stake",
+   "source": "stake",
+   "allDay": true,
+   "details": "Contractors will need access to the building all day.",
+   "location": "Stakecenter"
   },
   {
    "date": "2027-01-23",
