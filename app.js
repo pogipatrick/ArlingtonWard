@@ -219,14 +219,20 @@
       .sort(function (a, b) { return (b.posted || "").localeCompare(a.posted || ""); });
     if (!items.length) { box.appendChild(el("p", "muted", "No flyers right now.")); return; }
     items.forEach(function (f) {
-      var fig = el("figure", "flyer");
-      var a = el("a"); a.href = f.image; a.target = "_blank"; a.rel = "noopener";
-      var img = el("img"); img.src = f.image; img.alt = f.title; img.loading = "lazy";
-      a.appendChild(img); fig.appendChild(a);
+      // A supplement can be a flyer (image) or a text-only notice.
+      var fig = el("figure", "flyer" + (f.image ? "" : " note"));
+      if (f.image) {
+        var a = el("a"); a.href = f.image; a.target = "_blank"; a.rel = "noopener";
+        var img = el("img"); img.src = f.image; img.alt = f.title; img.loading = "lazy";
+        a.appendChild(img); fig.appendChild(a);
+      }
       var cap = el("figcaption");
       cap.appendChild(el("div", "what", f.title));
       if (f.details) cap.appendChild(el("div", "details muted", f.details));
-      if (f.link) { var b = el("a", "btn small", f.linkText || "Open link"); b.href = f.link; b.target = "_blank"; b.rel = "noopener"; cap.appendChild(b); }
+      if (f.email) { var m = el("a", "mail", f.email); m.href = "mailto:" + f.email; cap.appendChild(m); }
+      (f.links || (f.link ? [{ url: f.link, text: f.linkText }] : [])).forEach(function (l) {
+        var b = el("a", "btn small", l.text || "Open link"); b.href = l.url; b.target = "_blank"; b.rel = "noopener"; cap.appendChild(b);
+      });
       fig.appendChild(cap); box.appendChild(fig);
     });
   });

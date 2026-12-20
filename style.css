@@ -45,7 +45,7 @@ h2{margin:0 0 6px;font-size:1.25rem;font-weight:700}
 .service-notes{margin:0 0 12px;padding:0;list-style:none;font-size:.9rem;color:var(--muted)}
 .service-notes li::before{content:"• "}
 @media (max-width:600px){.service{grid-template-columns:1fr}.service-art svg{min-height:110px;max-height:140px}}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);border:1px solid var(--accent);padding:7px 16px;border-radius:2px;text-decoration:none;font-weight:400}
+.btn{display:inline-block;max-width:100%;overflow-wrap:anywhere;background:var(--accent);color:var(--accent-ink);border:1px solid var(--accent);padding:7px 16px;border-radius:2px;text-decoration:none;font-weight:400}
 .btn:hover{filter:brightness(1.1)}
 .btn.small{padding:5px 12px;font-size:.9rem}
 
@@ -99,9 +99,11 @@ button.tag.off::before{background:transparent;border:2px solid var(--c);width:6p
 
 
 /* Flyers */
-.flyers{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:12px}
+.flyers{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:12px;align-items:start}
 .flyer{margin:0;border:1px solid var(--line);border-radius:2px;overflow:hidden;display:flex;flex-direction:column}
 .flyer img{display:block;width:100%;height:auto;background:#fff}
+.flyer.note{border-top:3px solid var(--accent)}
+.flyer .mail{font-weight:600;overflow-wrap:anywhere}
 .flyer figcaption{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
 
 /* Footer */
