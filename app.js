@@ -30,6 +30,13 @@
     if (e.allDay) return e.endDate ? "Through " + short(parse(e.endDate)) : "All day";
     return fmtTime(e.start) + (e.end ? " to " + (e.endDate && e.endDate !== e.date ? short(parse(e.endDate)) + ", " : "") + fmtTime(e.end) : "");
   }
+  function chipTime(e) {
+    var a = fmtTime(e.start).replace(" ", "").toLowerCase();
+    if (!e.end || (e.endDate && e.endDate !== e.date)) return a;
+    var b = fmtTime(e.end).replace(" ", "").toLowerCase();
+    if (a.slice(-2) === b.slice(-2)) a = a.slice(0, -2);
+    return a + "–" + b;
+  }
   function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
   function last(e) { return e.endDate || e.date; }
   function onDay(k) { return events.filter(function (e) { return e.date <= k && last(e) >= k; }); }
@@ -104,7 +111,7 @@
       if (!list.length) li.appendChild(el("div", "muted small", "Regular Sunday meetings."));
       var u2 = el("ul", "mini");
       list.forEach(function (e) {
-        var x = el("li", "t-" + e.type, (e.allDay ? "" : fmtTime(e.start) + " · ") + e.title);
+        var x = el("li", "t-" + e.type, (e.allDay ? "" : when(e) + " · ") + e.title);
         u2.appendChild(x);
       });
       li.appendChild(u2);
@@ -125,7 +132,7 @@
       var cell = el("div", "cell" + (d.getMonth() !== m ? " other" : "") + (key(d) === todayKey ? " today" : ""));
       cell.appendChild(el("div", "num", d.getDate()));
       onDay(key(d)).forEach(function (e) {
-        var c = el("div", "chip t-" + e.type, (e.allDay ? "" : fmtTime(e.start).replace(" ", "").toLowerCase() + " ") + e.title);
+        var c = el("div", "chip t-" + e.type, (e.allDay ? "" : chipTime(e) + " ") + e.title);
         c.title = e.title + " · " + when(e) + (e.location ? " · " + e.location : "");
         cell.appendChild(c);
       });
@@ -136,6 +143,37 @@
     var list = events.filter(function (e) { return e.date.slice(0, 7) <= mk && last(e).slice(0, 7) >= mk; });
     if (!list.length) ul.appendChild(el("li", "empty muted", "Nothing on the calendar this month yet."));
     list.forEach(function (e) { ul.appendChild(item(e, true)); });
+  }
+
+  function hhmm(t, addMin) { var m = +t.slice(0, 2) * 60 + +t.slice(3) + addMin; return String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0"); }
+
+  // Adds the regular Sunday meetings (with start and end times) to every Sunday,
+  // except conference weekends. "Sacrament meeting only" Sundays are one hour.
+  // A ward note like "Christmas sacrament meeting" becomes that Sunday's title.
+  function addSundayMeetings(list) {
+    var out = list.slice(), d = parse("2026-11-01"), stop = parse("2028-01-31");
+    for (; d <= stop; d = addDays(d, 7)) {
+      var k = key(d), day = list.filter(function (e) { return e.date <= k && last(e) >= k; });
+      if (day.some(function (e) { return /General Conference|Stake Conference/i.test(e.title); })) continue;
+      var t = SERVICE.filter(function (s) { return s.from <= k; }).pop();
+      var only = day.some(function (e) { return /sacrament meeting only/i.test(e.title + " " + (e.details || "")); });
+      var named = day.filter(function (e) { return e.type === "sunday" && /sacrament meeting/i.test(e.title) && !/only|now starts/i.test(e.title); })[0];
+      var mid = hhmm(t.start, 60);
+      out.push({
+        date: k, start: t.start, end: only ? mid : t.end, type: "sunday",
+        title: named ? named.title : (only ? "Sacrament meeting" : "Sunday meetings"),
+        details: only ? "Sacrament meeting only." : "Sacrament meeting " + fmtTime(t.start) + " to " + fmtTime(mid) + ", then classes until " + fmtTime(t.end) + ".",
+        location: "Arlington Stake Center"
+      });
+    }
+    out = out.filter(function (e) {
+      if (e.title === "Sacrament meeting only") return false;
+      if (e.type === "sunday" && e.allDay && /sacrament meeting/i.test(e.title) && !/only|now starts/i.test(e.title)) return false;
+      return true;
+    });
+    return out.sort(function (a, b) {
+      return (a.date + (a.allDay ? "" : a.start || "")).localeCompare(b.date + (b.allDay ? "" : b.start || ""));
+    });
   }
 
   // Ward events that the stake calendar
@@ -166,7 +204,7 @@
 
   Promise.all([getJSON("data/events.json", null), getJSON("data/stake.json", { events: [] })]).then(function (res) {
     if (!res[0]) { document.getElementById("week-range").textContent = "Couldn't load the calendar. Please refresh."; return; }
-    all = merge(res[0], res[1].events || []);
+    all = addSundayMeetings(merge(res[0], res[1].events || []));
     if (res[1].updated) {
       var u = new Date(res[1].updated);
       document.getElementById("stake-updated").textContent = "Stake events last changed " + short(u) + ", " + u.getFullYear() + ". The site checks the stake calendar for changes every few hours.";
