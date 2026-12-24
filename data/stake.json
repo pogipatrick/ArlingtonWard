@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:26-08:00",
+ "updated": "2026-12-24T03:27-08:00",
  "events": [
   {
    "date": "2026-11-29",
@@ -79,6 +79,25 @@
    "source": "stake",
    "start": "18:00",
    "end": "21:00",
+   "location": "Arlington Stake Center"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Stake primary",
+   "type": "stake",
+   "source": "stake",
+   "start": "14:00",
+   "end": "16:00",
+   "details": "Primary. Mariana McGuire",
+   "location": "Arlington Stake Center"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Stake primary",
+   "type": "stake",
+   "source": "stake",
+   "start": "14:00",
+   "end": "16:00",
    "location": "Arlington Stake Center"
   },
   {
