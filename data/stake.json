@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:39-08:00",
+ "updated": "2026-12-28T10:58-08:00",
  "events": [
   {
    "date": "2026-11-29",
@@ -91,6 +91,15 @@
    "location": "Arlington Stake Center"
   },
   {
+   "date": "2027-01-01",
+   "title": "Lakewood Ward Basketball",
+   "type": "stake",
+   "source": "stake",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Arlington Stake Center"
+  },
+  {
    "date": "2027-01-03",
    "title": "Fast Sunday",
    "type": "stake",
@@ -107,6 +116,24 @@
    "location": "Arlington Stake Center"
   },
   {
+   "date": "2027-01-08",
+   "title": "Lakewood Ward Basketball",
+   "type": "stake",
+   "source": "stake",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Arlington Stake Center"
+  },
+  {
+   "date": "2027-01-11",
+   "title": "Lakewood Ward Basketball",
+   "type": "stake",
+   "source": "stake",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Arlington Stake Center"
+  },
+  {
    "date": "2027-01-15",
    "title": "Painting classrooms and door jams",
    "type": "stake",
@@ -116,6 +143,15 @@
    "location": "Stakecenter"
   },
   {
+   "date": "2027-01-15",
+   "title": "Lakewood Ward Basketball",
+   "type": "stake",
+   "source": "stake",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Arlington Stake Center"
+  },
+  {
    "date": "2027-01-16",
    "title": "Painting Classrooms and door jams",
    "type": "stake",
@@ -123,6 +159,15 @@
    "allDay": true,
    "details": "Contractors will need access to the building all day.",
    "location": "Stakecenter"
+  },
+  {
+   "date": "2027-01-18",
+   "title": "Lakewood Ward Basketball",
+   "type": "stake",
+   "source": "stake",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Arlington Stake Center"
   },
   {
    "date": "2027-01-23",
@@ -139,6 +184,24 @@
    "type": "stake",
    "source": "stake",
    "allDay": true
+  },
+  {
+   "date": "2027-01-25",
+   "title": "Lakewood Ward Basketball",
+   "type": "stake",
+   "source": "stake",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Arlington Stake Center"
+  },
+  {
+   "date": "2027-01-29",
+   "title": "Lakewood Ward Basketball",
+   "type": "stake",
+   "source": "stake",
+   "start": "18:30",
+   "end": "20:30",
+   "location": "Arlington Stake Center"
   },
   {
    "date": "2027-01-31",
