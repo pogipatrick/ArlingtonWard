@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-28T10:58-08:00",
+ "updated": "2026-12-29T22:14-08:00",
  "events": [
-  {
-   "date": "2026-11-29",
-   "title": "Stake Choir Practice",
-   "type": "stake",
-   "source": "stake",
-   "start": "16:00",
-   "end": "17:30",
-   "location": "Arlington Stake Center"
-  },
   {
    "date": "2026-12-03",
    "title": "Stake Temple Recommend Renewal Night",
@@ -210,6 +201,15 @@
    "source": "stake",
    "start": "19:00",
    "end": "20:30",
+   "location": "Arlington Stake Center"
+  },
+  {
+   "date": "2027-02-02",
+   "title": "Everett Washington Mission",
+   "type": "stake",
+   "source": "stake",
+   "start": "11:00",
+   "end": "17:00",
    "location": "Arlington Stake Center"
   },
   {
