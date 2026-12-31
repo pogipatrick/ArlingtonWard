@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:14-08:00",
+ "updated": "2026-12-30T22:13-08:00",
  "events": [
   {
    "date": "2026-12-03",
@@ -195,6 +195,16 @@
    "location": "Arlington Stake Center"
   },
   {
+   "date": "2027-01-30",
+   "title": "Stake Primary music Devotional Practice",
+   "type": "stake",
+   "source": "stake",
+   "start": "10:30",
+   "end": "12:00",
+   "details": "Music devotional",
+   "location": "Arlington Stake Center"
+  },
+  {
    "date": "2027-01-31",
    "title": "Arlington Stake Primary Music Devotional",
    "type": "stake",
@@ -263,12 +273,32 @@
    "allDay": true
   },
   {
+   "date": "2027-03-13",
+   "title": "Setup RS Broadcast",
+   "type": "stake",
+   "source": "stake",
+   "start": "10:00",
+   "end": "12:00",
+   "details": "Set up cultural hall for broadcast event on Sunday",
+   "location": "Arlington Stake Center"
+  },
+  {
    "date": "2027-03-14",
    "title": "Relief Society Broadcast",
    "type": "stake",
    "source": "stake",
    "allDay": true,
    "endDate": "2027-03-15"
+  },
+  {
+   "date": "2027-03-14",
+   "title": "Stake RS Womens Broadcast",
+   "type": "stake",
+   "source": "stake",
+   "start": "16:00",
+   "end": "22:00",
+   "details": "Potatoe bar, salad, desserts",
+   "location": "Arlington Stake Center"
   },
   {
    "date": "2027-03-20",
