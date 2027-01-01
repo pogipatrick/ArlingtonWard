@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:13-08:00",
+ "updated": "2026-12-31T17:23-08:00",
  "events": [
   {
    "date": "2026-12-03",
@@ -557,6 +557,15 @@
    "type": "stake",
    "source": "stake",
    "allDay": true
+  },
+  {
+   "date": "2027-12-31",
+   "title": "New Year's Gathering",
+   "type": "stake",
+   "source": "stake",
+   "start": "18:00",
+   "end": "23:30",
+   "location": "Arlington Stake Center"
   }
  ]
 }
